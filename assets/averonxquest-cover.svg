@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101C33"/>
+      <stop offset="1" stop-color="#1C2C48"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="80" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCA311"/>
+      <stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#FFFFFF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="560" rx="24" fill="url(#background)"/>
+  <rect width="1600" height="560" rx="24" fill="url(#grid)"/>
+  <circle cx="1335" cy="85" r="250" fill="#FCA311" fill-opacity=".07"/>
+  <circle cx="1335" cy="85" r="184" stroke="#FCA311" stroke-opacity=".27"/>
+  <circle cx="1335" cy="85" r="126" stroke="#FFFFFF" stroke-opacity=".16"/>
+  <g stroke="#FCA311" stroke-width="2" opacity=".78">
+    <path d="M1060 410H1170L1230 350H1340L1405 285H1510"/>
+    <path d="M1165 485V425L1230 360"/>
+    <path d="M1338 350V230L1400 168"/>
+  </g>
+  <g fill="#FCA311">
+    <circle cx="1060" cy="410" r="6"/><circle cx="1170" cy="410" r="6"/>
+    <circle cx="1230" cy="350" r="6"/><circle cx="1405" cy="285" r="6"/>
+    <circle cx="1510" cy="285" r="6"/><circle cx="1165" cy="485" r="6"/>
+  </g>
+  <rect x="88" y="76" width="9" height="78" rx="4.5" fill="url(#gold)"/>
+  <text x="120" y="108" fill="#FFD166" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">AVERONX PRESENTS</text>
+  <text x="88" y="258" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="-4">AveronXQUEST</text>
+  <rect x="92" y="293" width="480" height="5" rx="2.5" fill="url(#gold)"/>
+  <text x="88" y="356" fill="#F2F4F7" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="600">Where Innovation Meets Intelligence.</text>
+  <text x="88" y="408" fill="#C7D0DF" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="2">FIRST EDITION  ·  HACKATHON + TECHNOLOGY CONFERENCE</text>
+  <g transform="translate(88 458)">
+    <rect width="440" height="48" rx="24" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".18"/>
+    <text x="220" y="31" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">QUEST  ·  NAWABSHAH, SINDH, PAKISTAN</text>
+  </g>
+  <text x="1080" y="526" fill="#C7D0DF" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="2">BUILD  ·  ENGINEER  ·  LEAD</text>
+</svg>
