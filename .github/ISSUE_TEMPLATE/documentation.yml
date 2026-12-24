@@ -1,0 +1,22 @@
+name: Documentation correction or proposal
+description: Suggest an event-documentation update without sharing private information.
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include personal data, credentials, incident reports, or confidential information."
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should change?
+      description: Include the document path and the correction or proposal.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting source
+      description: Link an approved public source, or mark this as a proposal requiring organizer review.
+    validations:
+      required: true
